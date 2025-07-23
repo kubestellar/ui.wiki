@@ -2,7 +2,7 @@ Welcome to KubeStellar
 
 Our community meetings occur every other Thursday at 10am ET. You can receive meeting invites by joining our **Google Group** at [kubestellar.io/join_us](https://kubestellar.io/join_us). Simply click "Join" and you will start receiving meeting invitations the Monday before each meeting.
 
-Our meeting agenda is always [here](https://kubestellar.io/agenda)
+Our meeting agenda is always [here](https://kubestellar.io/agenda) (NOTE: you must join our Google Group at [kubestellar.io/join_us](https://kubestellar.io/join_us) to gain access to this document, we do not manage individual access requests)
 
 You can also subscribe directly to the [Community Meeting Calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWM4a2loZDZrOWwzZWQzZ29xanZwa3NuMWdfMjAyMzA1MThUMTQwMDAwWiBiM2Q2NWM5MmJlZDdhOTg4NGVmN2ZlOWUzZjZjOGZlZDE2ZjZmYjJmODExZjU3NTBmNTQ3NTY3YTVkZDU4ZmVkQGc&tmsrc=b3d65c92bed7a9884ef7fe9e3f6c8fed16f6fb2f811f5750f547567a5dd58fed%40group.calendar.google.com&scp=ALL)
 
